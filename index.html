@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가입하기 • Instagram</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container d-flex align-items-center justify-content-center min-vh-100">
+        <div class="row w-100 justify-content-center">
+            <!-- Signup Form centered -->
+            <div class="col-lg-4 col-md-6 col-sm-9 signup-content">
+                <div class="card p-4 mb-3 text-center border">
+                    <div class="logo-container mb-4">
+                        <h1 class="instagram-logo">Instagram</h1>
+                    </div>
+                    <p class="signup-intro text-secondary fw-bold mb-4">
+                        친구들의 사진과 동영상을 보려면 가입하세요.
+                    </p>
+                    <button
+                        class="btn btn-primary w-100 fw-bold mb-3 d-flex align-items-center justify-content-center gap-2">
+                        <i class="fab fa-facebook-square fs-5"></i> Facebook으로 로그인
+                    </button>
+
+                    <div class="separator mb-4">
+                        <span>또는</span>
+                    </div>
+
+                    <form id="signup-form" class="needs-validation" novalidate>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" id="contact" placeholder="휴대폰 번호 또는 이메일 주소"
+                                required>
+                        </div>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" id="fullname" placeholder="성명" required>
+                        </div>
+                        <div class="mb-2">
+                            <input type="text" class="form-control" id="username" placeholder="사용자 이름" required>
+                        </div>
+                        <div class="mb-3 position-relative">
+                            <input type="password" class="form-control" id="password" placeholder="비밀번호" required>
+                            <button type="button"
+                                class="btn btn-link text-decoration-none text-dark position-absolute end-0 top-50 translate-middle-y password-toggle"
+                                id="toggle-password">
+                                표시
+                            </button>
+                        </div>
+
+                        <p class="terms-text text-secondary mb-4">
+                            저희 서비스를 이용하는 사람이 귀하의 연락처 정보를 Instagram에 업로드했을 수도 있습니다. <a href="#"
+                                class="text-decoration-none fw-bold">더 알아보기</a>
+                            <br><br>
+                            가입하면 Instagram의 <a href="#" class="text-decoration-none fw-bold">약관</a>, <a href="#"
+                                class="text-decoration-none fw-bold">데이터 정책</a> 및 <a href="#"
+                                class="text-decoration-none fw-bold">쿠키 정책</a>에 동의하게 됩니다.
+                        </p>
+
+                        <button type="submit" class="btn btn-primary w-100 fw-bold py-2 mb-2" id="submit-btn" disabled>
+                            가입
+                        </button>
+                    </form>
+                </div>
+
+                <div class="card p-4 text-center border mb-4">
+                    <p class="mb-0">
+                        계정이 있으신가요? <a href="#" class="text-decoration-none fw-bold color-primary">로그인</a>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
